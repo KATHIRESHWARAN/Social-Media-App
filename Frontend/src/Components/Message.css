@@ -1,0 +1,11 @@
+/* Message.css */
+.message {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #f2d7d5;
+    color: #c0392b;
+    border: 1px solid #e74c3c;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}

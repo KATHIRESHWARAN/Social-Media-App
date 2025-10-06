@@ -1,0 +1,63 @@
+
+.user-menu-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-bottom: 2px solid #ddd;
+}
+
+
+.user-menu-header h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+
+.menu-list {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-list li {
+    display: inline-block;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #b0c4de;
+    cursor: not-allowed;
+}
+
+/* Styling for the disabled button */
+button:disabled {
+    background-color: #ddd; /* Gray out the button */
+    color: #888; /* Change text color */
+    cursor: not-allowed; /* Change cursor to indicate the button is locked */
+}
+
+/* Optional: Styling the button when it's in "Following" state */
+.disabled-button {
+    background-color: #4CAF50; /* Green color to show it's active */
+    color: white;
+}

@@ -1,0 +1,71 @@
+
+.comments-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Styling for the table */
+.comments-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.comments-table th, .comments-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+}
+
+.comments-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.comments-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.comments-table tr:hover {
+    background-color: #eaeaea;
+}
+
+.error-message {
+    color: red;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* Styling for the total comments count */
+.comments-count {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .comments-container {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    .comments-table th, .comments-table td {
+        font-size: 12px;
+    }
+
+    .comments-table {
+        margin-top: 15px;
+    }
+
+    .comments-count {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,59 @@
+
+.followers-container {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px; 
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.followers-heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.error-message {
+    color: red;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.no-followers-message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+
+.followers-table-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+.followers-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.followers-table th,
+.followers-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.followers-table th {
+    background-color: #f4f4f4;
+}
+
+.total-followers {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #333;
+}

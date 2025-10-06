@@ -1,0 +1,38 @@
+
+.header-container {
+    background-color: #333;
+    padding: 10px 0;
+    text-align: right;
+    color: white;
+}
+
+.header-container h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+.nav-container {
+    margin-top: 10px;
+}
+
+.nav-container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.nav-container li {
+    display: inline;
+    margin-right: 20px;
+}
+
+.nav-container a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+.nav-container a:hover {
+    text-decoration: none;
+    color: #dc0f0f;
+}

@@ -1,0 +1,79 @@
+
+.comment-form-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for the heading */
+h2 {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+
+/* Style for the form */
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.comment-textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* Style for the submit button */
+.comment-button {
+    background-color: #033f70;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.comment-button:hover {
+    background-color: #45a049;
+}
+
+/* Disable button when posting */
+.comment-button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+.comment-textarea:disabled {
+    background-color: #f0f0f0;
+    cursor: not-allowed;
+}
+
+/* Make form responsive */
+@media (max-width: 768px) {
+    .comment-form-container {
+        width: 90%;
+    }
+
+    .comment-textarea {
+        width: 100%;
+    }
+
+    .comment-button {
+        width: 100%;
+    }
+}
